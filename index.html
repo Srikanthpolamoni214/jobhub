@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JobHub — Find Your Next Role</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/942/942748.png" />
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span class="text-primary">Job</span>Hub
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample07"
+        aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsExample07">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+          <li class="nav-item"><a class="nav-link" href="browse.html">Browse</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <a href="login.html" class="btn btn-outline-primary">Login</a>
+          <a href="signup.html" class="btn btn-primary">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+<header class="hero py-5 py-lg-6 border-bottom">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1 class="display-5 fw-extrabold lh-tight">Find the job that fits your life</h1>
+        <p class="lead text-secondary">Search thousands of openings from top companies. Filter by role, level, and location.</p>
+        <form class="row gy-2 gx-2" action="jobs.html">
+          <div class="col-md-5">
+            <input class="form-control form-control-lg" name="q" placeholder="Search title or keyword">
+          </div>
+          <div class="col-md-4">
+            <input class="form-control form-control-lg" name="location" placeholder="Location (Remote, Bengaluru...)">
+          </div>
+          <div class="col-md-3 d-grid">
+            <button class="btn btn-primary btn-lg">Search Jobs</button>
+          </div>
+        </form>
+        <div class="d-flex gap-2 mt-2 small">
+          <span class="text-secondary">Popular:</span>
+          <a href="jobs.html?tag=frontend" class="badge text-bg-light">Frontend</a>
+          <a href="jobs.html?tag=backend" class="badge text-bg-light">Backend</a>
+          <a href="jobs.html?tag=data" class="badge text-bg-light">Data</a>
+          <a href="jobs.html?tag=devops" class="badge text-bg-light">DevOps</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <img class="img-fluid rounded-4 shadow" alt="People collaborating" src="https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=1600&auto=format&fit=crop" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="container py-5">
+  <div class="d-flex align-items-center justify-content-between mb-3">
+    <h2 class="h3 fw-bold mb-0">Featured Jobs</h2>
+    <a href="jobs.html" class="btn btn-outline-secondary btn-sm">View all jobs</a>
+  </div>
+  <div class="row g-4">
+    <!-- Job Card 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm job-card">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://logo.clearbit.com/google.com" class="rounded company-logo" alt="Google" />
+            <div>
+              <h5 class="mb-0">Frontend Engineer</h5>
+              <span class="text-secondary small">Google • Bengaluru</span>
+            </div>
+          </div>
+          <p class="mt-3 mb-2">Build performant UIs with React and modern tooling.</p>
+          <div class="d-flex flex-wrap gap-2 small mb-3">
+            <span class="badge text-bg-primary-subtle">React</span>
+            <span class="badge text-bg-primary-subtle">TypeScript</span>
+            <span class="badge text-bg-primary-subtle">CSS</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="badge text-bg-success">Full-time</span>
+            <a class="btn btn-sm btn-primary" href="jobs.html#google-fe">Apply</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Job Card 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm job-card">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://logo.clearbit.com/amazon.com" class="rounded company-logo" alt="Amazon" />
+            <div>
+              <h5 class="mb-0">Backend Developer</h5>
+              <span class="text-secondary small">Amazon • Hyderabad</span>
+            </div>
+          </div>
+          <p class="mt-3 mb-2">Design APIs, scale microservices, and optimize latency.</p>
+          <div class="d-flex flex-wrap gap-2 small mb-3">
+            <span class="badge text-bg-primary-subtle">Node.js</span>
+            <span class="badge text-bg-primary-subtle">AWS</span>
+            <span class="badge text-bg-primary-subtle">Docker</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="badge text-bg-warning">Hybrid</span>
+            <a class="btn btn-sm btn-primary" href="jobs.html#amazon-be">Apply</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Job Card 3 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm job-card">
+        <div class="card-body">
+          <div class="d-flex align-items-center gap-3">
+            <img src="https://logo.clearbit.com/microsoft.com" class="rounded company-logo" alt="Microsoft" />
+            <div>
+              <h5 class="mb-0">Data Scientist</h5>
+              <span class="text-secondary small">Microsoft • Remote (India)</span>
+            </div>
+          </div>
+          <p class="mt-3 mb-2">Model user behavior and build ML pipelines.</p>
+          <div class="d-flex flex-wrap gap-2 small mb-3">
+            <span class="badge text-bg-primary-subtle">Python</span>
+            <span class="badge text-bg-primary-subtle">SQL</span>
+            <span class="badge text-bg-primary-subtle">ML</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="badge text-bg-info">Remote</span>
+            <a class="btn btn-sm btn-primary" href="jobs.html#microsoft-ds">Apply</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-light py-5 border-top border-bottom">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-4 rounded-4 bg-white shadow-sm h-100">
+          <h5 class="fw-bold">Verified Companies</h5>
+          <p class="text-secondary">We review every company and listing to ensure quality.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded-4 bg-white shadow-sm h-100">
+          <h5 class="fw-bold">1-Click Apply</h5>
+          <p class="text-secondary">Save time with pre-filled applications and auto-tracked status.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 rounded-4 bg-white shadow-sm h-100">
+          <h5 class="fw-bold">Career Tools</h5>
+          <p class="text-secondary">Resume templates, salary insights, and interview prep.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container py-5">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-6">
+      <img class="img-fluid rounded-4 shadow" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop" alt="Team at work" />
+    </div>
+    <div class="col-lg-6">
+      <h2 class="h3 fw-bold">Built for job seekers and teams</h2>
+      <p class="text-secondary">Whether you’re exploring new roles or hiring, JobHub brings clarity to the process: transparent salaries, clear job descriptions, and powerful filters.</p>
+      <a class="btn btn-outline-primary me-2" href="browse.html">Browse Categories</a>
+      <a class="btn btn-primary" href="jobs.html">Find Jobs</a>
+    </div>
+  </div>
+</div>
+
+  <footer class="mt-5 pt-5 border-top bg-light">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h5 class="fw-bold mb-2">Stay in the loop</h5>
+          <p class="text-secondary mb-3">Get fresh jobs weekly. No spam. Unsubscribe anytime.</p>
+          <form class="row g-2" onsubmit="event.preventDefault(); toast('Subscribed! Check your inbox.');">
+            <div class="col-8 col-sm-9">
+              <input type="email" class="form-control form-control-lg" placeholder="you@example.com" required>
+            </div>
+            <div class="col-4 col-sm-3 d-grid">
+              <button class="btn btn-primary btn-lg">Subscribe</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-3">
+          <ul class="list-unstyled small">
+            <li><a href="#" class="link-secondary text-decoration-none">About</a></li>
+            <li><a href="#" class="link-secondary text-decoration-none">Blog</a></li>
+            <li><a href="#" class="link-secondary text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <p class="small text-secondary mb-2">Made with ❤️ using Bootstrap.</p>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="#">Terms</a>
+            <a class="link-secondary" href="#">Privacy</a>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top small text-secondary">
+        <p class="mb-0">© <span id="yearSpan"></span> JobHub. All rights reserved.</p>
+        <a href="#" class="text-decoration-none">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
